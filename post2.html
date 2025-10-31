@@ -1,43 +1,110 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="tr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Postlar</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brownie Tarifi | Blog Sitesi</title>
 
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: "Segoe UI", "Trebuchet MS", Verdana, sans-serif;
+      background-color: #f8f9fa;
+      color: #333;
+    }
+    h1, h3, h4 {
+      font-family: "Segoe UI", "Trebuchet MS", Verdana, sans-serif;
+    }
+    .post-img {
+      height: 350px;
+      object-fit: cover;
+      border-radius: 10px;
+      transition: transform 0.3s ease;
+    }
+    .post-card:hover .post-img {
+      transform: scale(1.05);
+    }
+    .list-group-item {
+      background-color: #d1ecf1;
+      border: 1px solid #bee5eb;
+    }
+    footer a {
+      color: #f8f9fa;
+      margin: 0 10px;
+      transition: color 0.3s;
+    }
+    footer a:hover {
+      color: #ffc107;
+    }
+  </style>
 </head>
 <body>
-   <div class="header">
-  
-       <h1>Blog Sitesi</h1>
-    <nav>
-         <ul>
-            <li><a href="index.html">Ana Sayfa</a></li>
-            <li><a href="post1.html">Blog Gönderisi</a></li>
-            
-        </ul>
-     </nav></div>
-    <div class="content single-post-content">
-       <article class="post">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSK0_U0l2n_XxKUm-T7jn5nN5Na89pnGTH40A&s" alt="brownie">
-            <h3>Brownie Tarifi</h3> 
-            <p>Brownie, çikolata severlerin vazgeçilmezi olan yoğun, nemli ve yumuşak dokulu bir tatlıdır. Dışı hafif kabuk tutarken iç kısmı ıslak kalır. Gerçek bir brownie yapmanın sırrı, çikolatayı eritip tereyağıyla karıştırırken sıcaklığı doğru ayarlamaktır — bu sayede hem parlak bir doku hem de derin bir aroma elde edilir. Üzerine ceviz, fındık veya çikolata parçaları ekleyerek kendi damak zevkine göre zenginleştirebilirsin. Sıcak servis edilip vanilyalı dondurma ile tamamlandığında unutulmaz bir lezzet ortaya çıkar.</p>
-            <h4>Malzemeler</h4>
-            <ul>
-  <li>200 gram bitter çikolata</li>
-  <li>150 gram tereyağı</li>
-  <li>3 adet yumurta</li>
-  <li>1 su bardağı toz şeker</li>
-  <li>1 su bardağı un</li>
-  <li>2 yemek kaşığı kakao</li>
-  <li>1 paket vanilin</li>
-  <li>Bir tutam tuz</li>
-  <li>İsteğe göre ceviz veya çikolata parçaları</li>
-</ul>
-        </article> 
-</div>
-        <footer>2025 Blog Sitesi</footer>
 
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">Blog Sitesi</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="index.html">Ana Sayfa</a></li>
+        <li class="nav-item"><a class="nav-link active" href="post2.html">Blog Gönderisi</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- İçerik -->
+<section class="py-5">
+  <div class="container">
+    <div class="card shadow-sm mx-auto post-card" style="max-width: 800px;">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSK0_U0l2n_XxKUm-T7jn5nN5Na89pnGTH40A&s" class="card-img-top post-img" alt="brownie">
+      <div class="card-body">
+        <h3 class="card-title text-center mb-3">Brownie Tarifi</h3>
+        <p class="card-text">
+          Brownie, çikolata severlerin vazgeçilmezi olan yoğun, nemli ve yumuşak dokulu bir tatlıdır.
+          Dışı hafif kabuk tutarken iç kısmı ıslak kalır. Gerçek bir brownie yapmanın sırrı, çikolatayı eritip tereyağıyla karıştırırken sıcaklığı doğru ayarlamaktır — 
+          bu sayede hem parlak bir doku hem de derin bir aroma elde edilir.
+          Üzerine ceviz, fındık veya çikolata parçaları ekleyerek kendi damak zevkine göre zenginleştirebilirsin.
+          Sıcak servis edilip vanilyalı dondurma ile tamamlandığında unutulmaz bir lezzet ortaya çıkar.
+        </p>
+
+        <h4 class="mt-4">Malzemeler</h4>
+        <ul class="list-group list-group-flush mb-3">
+          <li class="list-group-item">200 gram bitter çikolata</li>
+          <li class="list-group-item">150 gram tereyağı</li>
+          <li class="list-group-item">3 adet yumurta</li>
+          <li class="list-group-item">1 su bardağı toz şeker</li>
+          <li class="list-group-item">1 su bardağı un</li>
+          <li class="list-group-item">2 yemek kaşığı kakao</li>
+          <li class="list-group-item">1 paket vanilin</li>
+          <li class="list-group-item">Bir tutam tuz</li>
+          <li class="list-group-item">İsteğe göre ceviz veya çikolata parçaları</li>
+        </ul>
+
+        <div class="text-center mt-4">
+          <a href="index.html" class="btn btn-warning"><i class="fas fa-arrow-left"></i> Ana Sayfaya Dön</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-dark text-light text-center py-4">
+  <p class="mb-2">2025 Blog Sitesi</p>
+  <div>
+    <a href="#"><i class="fab fa-facebook fa-lg"></i></a>
+    <a href="#"><i class="fab fa-twitter fa-lg"></i></a>
+    <a href="#"><i class="fab fa-instagram fa-lg"></i></a>
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
